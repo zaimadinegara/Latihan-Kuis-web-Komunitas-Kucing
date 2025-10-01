@@ -1,0 +1,30 @@
+body.bg-light-subtle {
+    background-color: #f7fcf5 !important; 
+}
+
+.navbar-modern {
+    background-color: #3f51b5 !important; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.main-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.img-hover-effect:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2) !important;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-modern {
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-modern:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
